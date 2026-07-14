@@ -1,5 +1,3 @@
-# springbootA573D
-springbootA573D高校学科专业建设管理系统
 ## 源码问题查看主页咨询
 
 ### 一、关键词
